@@ -16,6 +16,12 @@ changes belong in [docs/known-limitations.md](docs/known-limitations.md).
 
 ## Unreleased
 
+### Fixed
+
+- The update checker now uses versions of its URL and JSON libraries that fix
+  published security advisories, so a malformed update feed or link can no longer
+  crash it.
+
 ## 0.2.5 — 2026-10-13
 
 This release lets any Curve instance be limited to part of the picture, by a
