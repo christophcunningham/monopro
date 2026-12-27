@@ -18,6 +18,11 @@ workspace = true
 name = "monopro"
 path = "src/main.rs"
 
+# Owns the main thread, so it has no test harness; it says how to run it.
+[[test]]
+name = "drag_over_file_window"
+harness = false
+
 [dependencies]
 raw-core.workspace = true
 raw-gpu.workspace = true
@@ -73,3 +78,6 @@ sparkle-updater = "0.1.0"
 # keeping our skip choice and Sparkle's skip machinery in agreement.
 objc2-foundation = { version = "0.3", features = ["NSUserDefaults"] }
 
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+winit = "0.30.13" # `tests/drag_over_file_window.rs`; the one eframe already uses
+objc2-foundation = { version = "0.3", features = ["NSDate", "NSRunLoop"] }

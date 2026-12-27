@@ -2,7 +2,7 @@
 
 monopro is a monochrome RAW processor: one Cargo workspace of four crates that builds
 one binary, `monopro`, which opens a window or runs headlessly from the command line.
-`vendor/` holds two patched dependencies; they are not workspace members, and each
+`vendor/` holds three patched dependencies; they are not workspace members, and each
 explains its patch in `LOCAL-PATCH.md`.
 
 This file is orientation, not a rulebook. It lists the facts about this repository

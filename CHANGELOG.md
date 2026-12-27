@@ -16,6 +16,10 @@ changes belong in [docs/known-limitations.md](docs/known-limitations.md).
 
 ## Unreleased
 
+Fixed
+- On a Mac, dragging a file while a file window was open could make monopro
+  quit. It now stays open.
+
 ## 0.2.5 — 2026-10-13
 
 This release lets any Curve instance be limited to part of the picture, by a

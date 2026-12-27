@@ -9,8 +9,9 @@
 # decisions, and are deliberately not switched on here by accident of copying a
 # template.
 #
-# There are no git dependencies to pin: the two patched crates are vendored path
-# dependencies (vendor/sparkle-updater, vendor/egui_tiles), each with a LOCAL-PATCH.md.
+# There are no git dependencies to pin: the three patched crates are vendored path
+# dependencies (vendor/sparkle-updater, vendor/egui_tiles, vendor/winit), each with a
+# LOCAL-PATCH.md.
 
 [graph]
 # Every shipped target, so a Windows- or Linux-only dependency (windows-sys, the
