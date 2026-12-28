@@ -21,6 +21,8 @@ changes belong in [docs/known-limitations.md](docs/known-limitations.md).
 - The update checker now uses versions of its URL and JSON libraries that fix
   published security advisories, so a malformed update feed or link can no longer
   crash it.
+- On Linux, the library monopro uses to talk to screen readers includes a published
+  security fix, so an unusual message can no longer cut that connection.
 
 ## 0.2.5 — 2026-10-13
 
